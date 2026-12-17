@@ -2,7 +2,11 @@
 
 A 3D molecule viewer for organic chemistry students. Type a molecule's name to see a rotatable model, switch between ball-and-stick and space-filling views, show R/S labels on stereocenters, and click atoms to measure bond lengths, angles and dihedral angles.
 
-- 361 molecules are built in and load instantly: 349 common organic molecules plus 12 inorganic molecules and ions for VSEPR (water, ammonia, sulfur hexafluoride, and others) with experimental bond angles.
+- 436 molecules are built in and load instantly. An **Organic | Inorganic** switch shows one part of the library at a time:
+  - Organic: 349 common organic molecules.
+  - Inorganic: 87 molecules, ions and ionic solids with experimental geometries, in five groups: VSEPR shapes (every electron-group arrangement), small molecules, polyatomic ions, acids, and ionic solids shown as crystal lattices (NaCl, CsCl, CaF₂, ZnS). Phosphoric acid, borane and carbon disulfide are listed in both.
+- Formulas work too: type `H2SO4`, `SF4`, `NH4+`, `SO4 2-` or `C2H6O` (when several molecules share a formula, the viewer lists them). Formulas need capital letters for element symbols.
+- Ionic compounds that aren't built in are assembled from their ions, by name or formula: `potassium nitrate`, `Ca(NO3)2`, `(NH4)2SO4`, `iron(III) oxide`, `Fe2O3`. The viewer works out the ratio of ions from their charges, names the compound (Fe2O3 → iron(III) oxide), and shows the ions side by side. Metals with more than one common charge need a Roman numeral in the name.
 - Any other name is looked up on [PubChem](https://pubchem.ncbi.nlm.nih.gov/), and the 3D model is computed in the browser from PubChem's SMILES.
 - Link straight to a molecule with `#name` (for example `#caffeine`) or `#cid-` plus a PubChem compound number (for example `#cid-3314`).
 
